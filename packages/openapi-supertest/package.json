@@ -45,7 +45,7 @@
     "@map-colonies/eslint-config": "workspace:^",
     "@map-colonies/tsconfig": "workspace:^",
     "@microsoft/api-extractor": "catalog:",
-    "@types/body-parser": "1.19.6",
+    "@types/body-parser": "2.2.0",
     "@types/express": "5.0.6",
     "@types/node": "catalog:",
     "@types/supertest": "catalog:",
