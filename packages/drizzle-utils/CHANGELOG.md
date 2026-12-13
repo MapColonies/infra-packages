@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.1](https://github.com/MapColonies/infra-packages/compare/drizzle-utils-v1.1.0...drizzle-utils-v1.1.1) (2026-12-13)
+
+
+### 🐛 Bug Fixes
+
+* **tracing-utils,drizzle-utils,openapi-supertest,js-logger:** await returned promises ([#383](https://github.com/MapColonies/infra-packages/issues/383)) ([10093f7](https://github.com/MapColonies/infra-packages/commit/10093f7e4fc7ccea7cced681ac2ecb2c7e52b184))
+
 ## [1.1.0](https://github.com/MapColonies/infra-packages/compare/drizzle-utils-v1.0.0...drizzle-utils-v1.1.0) (2026-11-01)
 
 
