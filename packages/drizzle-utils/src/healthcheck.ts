@@ -10,7 +10,7 @@ async function promiseTimeout<T>(ms: number, promise: Promise<T>): Promise<T> {
   });
 
   // Returns a race between our timeout and the passed in promise
-  return Promise.race([promise, timeout]);
+  return await Promise.race([promise, timeout]);
 }
 
 const DEFAULT_DB_CONNECTION_TIMEOUT = 5000;
@@ -29,6 +29,6 @@ export function healthCheck(connection: Pool, dbConnectionTimeout = DEFAULT_DB_C
     const check = connection.query('SELECT 1').then(() => {
       return;
     });
-    return promiseTimeout<void>(dbConnectionTimeout, check);
+    return await promiseTimeout<void>(dbConnectionTimeout, check);
   };
 }

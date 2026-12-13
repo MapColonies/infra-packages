@@ -71,7 +71,7 @@ export function withSpanAsyncV4<Args extends unknown[]>(
     if (!tracer) {
       throw new Error('Tracer not found on class instance');
     }
-    return asyncCallWithSpan(async () => originalMethod.call(this, ...args), tracer, String(propertyKey));
+    return await asyncCallWithSpan(async () => await originalMethod.call(this, ...args), tracer, String(propertyKey));
   };
 
   return descriptor;

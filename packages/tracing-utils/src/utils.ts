@@ -53,7 +53,7 @@ export const asyncCallWithSpan = async <T>(
   spanName: string,
   spanOptions?: SpanOptions
 ): Promise<T> => {
-  return new Promise((resolve, reject) => {
+  return await new Promise((resolve, reject) => {
     return tracer.startActiveSpan(spanName, spanOptions ?? {}, (span) => {
       fn(span)
         .then((result) => {

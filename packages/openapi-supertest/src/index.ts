@@ -153,7 +153,7 @@ export async function createRequestSender<Paths extends PathsTemplate = never, O
     // @ts-expect-error as we iterate over all the operations, the operationId is always defined
     // eslint-disable-next-line @typescript-eslint/explicit-function-return-type
     returnObj[operation] = async (options: RequestOptions<T['operations'][keyof T['operations']]>) =>
-      sendRequest(app, { path, method: method as 'get', ...options }, baseOptions);
+      await sendRequest(app, { path, method: method as 'get', ...options }, baseOptions);
   }
 
   return returnObj as RequestSender<Paths, Operations>;

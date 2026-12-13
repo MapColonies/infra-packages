@@ -103,7 +103,7 @@ describe('v4 decorators', () => {
 
         @withSpanAsyncV4
         public async testMethod(): Promise<string> {
-          return Promise.resolve('success');
+          return await Promise.resolve('success');
         }
       }
 
@@ -124,7 +124,7 @@ describe('v4 decorators', () => {
 
         @withSpanAsyncV4
         public async multiply(a: number, b: number): Promise<number> {
-          return Promise.resolve(a * b);
+          return await Promise.resolve(a * b);
         }
       }
 
@@ -144,7 +144,7 @@ describe('v4 decorators', () => {
 
         @withSpanAsyncV4
         public async throwError(): Promise<void> {
-          return Promise.reject(new Error('async test error'));
+          return await Promise.reject(new Error('async test error'));
         }
       }
 
@@ -166,7 +166,7 @@ describe('v4 decorators', () => {
 
         @withSpanAsyncV4
         public async getValue(): Promise<number> {
-          return Promise.resolve(this.value);
+          return await Promise.resolve(this.value);
         }
       }
 
