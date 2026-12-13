@@ -89,7 +89,7 @@ describe('tracing-utils', () => {
   describe('asyncCallWithSpan', () => {
     it('should create span and resolve with result on success', async () => {
       const tracer = trace.getTracer('test');
-      const result = await asyncCallWithSpan(async () => Promise.resolve('success'), tracer, 'test-span');
+      const result = await asyncCallWithSpan(async () => await Promise.resolve('success'), tracer, 'test-span');
 
       expect(result).toBe('success');
 
@@ -106,7 +106,7 @@ describe('tracing-utils', () => {
       await asyncCallWithSpan(
         async (span) => {
           receivedSpan = span !== undefined;
-          return Promise.resolve();
+          return await Promise.resolve();
         },
         tracer,
         'test-span'
@@ -122,7 +122,7 @@ describe('tracing-utils', () => {
       await expect(
         asyncCallWithSpan(
           async () => {
-            return Promise.reject(error);
+            return await Promise.reject(error);
           },
           tracer,
           'test-span'
@@ -138,7 +138,7 @@ describe('tracing-utils', () => {
 
     it('should accept span options', async () => {
       const tracer = trace.getTracer('test');
-      await asyncCallWithSpan(async () => Promise.resolve('success'), tracer, 'test-span', { attributes: { testAttr: 'value' } });
+      await asyncCallWithSpan(async () => await Promise.resolve('success'), tracer, 'test-span', { attributes: { testAttr: 'value' } });
 
       const spans = context.exporter.getFinishedSpans();
       expect(spans[0]!.attributes).toHaveProperty('testAttr', 'value');

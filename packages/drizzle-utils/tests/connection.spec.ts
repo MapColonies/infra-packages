@@ -53,7 +53,7 @@ describe('#initConnection', function () {
   });
 
   afterAll(async function () {
-    await Promise.all(createdPools.map(async (pool) => pool.end()));
+    await Promise.all(createdPools.map(async (pool) => await pool.end()));
   });
 
   it('should return a connected pool', async function () {
