@@ -24,6 +24,7 @@ The config requires [TypeScript](https://www.typescriptlang.org/) 5.5 or later.
 
 - `tsconfig-app.json` - For use in services like ts-server-boilerplate
 - `tsconfig-library.json` - For use in libraries published to npm
+- `tsconfig-build.json` - Build-only preset that sets `rootDir` to `${configDir}/src`. Extend it from `tsconfig.build.json` together with the package `tsconfig.json`: `"extends": ["./tsconfig.json", "@map-colonies/tsconfig/tsconfig-build"]`
 - `tsconfig-base.json` - The base tsconfig file
 
 ## Resources
