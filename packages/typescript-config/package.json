@@ -21,6 +21,9 @@
     "tsconfig-library.json",
     "tsconfig-build.json"
   ],
+  "peerDependencies": {
+    "@types/node": ">=24"
+  },
   "devDependencies": {
     "publint": "catalog:"
   }

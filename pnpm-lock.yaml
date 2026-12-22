@@ -972,6 +972,10 @@ importers:
         version: link:../../internal/vitest-config
 
   packages/typescript-config:
+    dependencies:
+      '@types/node':
+        specifier: '>=24'
+        version: 26.6.6
     devDependencies:
       publint:
         specifier: 'catalog:'
