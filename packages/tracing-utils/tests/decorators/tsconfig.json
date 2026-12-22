@@ -3,6 +3,7 @@
   "include": ["v4.spec.ts"],
   "exclude": ["v5.spec.ts"],
   "compilerOptions": {
-    "experimentalDecorators": true
+    "experimentalDecorators": true,
+    "rootDir": "../.."
   }
 }
