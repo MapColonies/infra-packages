@@ -102,7 +102,7 @@ cd packages/package-name
 
 ```json
 {
-  "extends": "./tsconfig.json",
+  "extends": ["./tsconfig.json", "@map-colonies/tsconfig/tsconfig-build"],
   "include": ["src"],
   "exclude": ["**/*.spec.ts"]
 }
@@ -261,7 +261,7 @@ Every package must have a README with:
 
 // tsconfig.build.json (production build)
 {
-  "extends": "./tsconfig.json",
+  "extends": ["./tsconfig.json", "@map-colonies/tsconfig/tsconfig-build"],
   "exclude": ["tests/**"]
 }
 ```
