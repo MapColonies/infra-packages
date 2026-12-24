@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.0.1](https://github.com/MapColonies/infra-packages/compare/tracing-utils-v3.0.0...tracing-utils-v3.0.1) (2026-12-24)
+
+
+### 🐛 Bug Fixes
+
+* **tracing-utils,drizzle-utils,openapi-supertest,js-logger:** await returned promises ([#383](https://github.com/MapColonies/infra-packages/issues/383)) ([10093f7](https://github.com/MapColonies/infra-packages/commit/10093f7e4fc7ccea7cced681ac2ecb2c7e52b184))
+
 ## [3.0.0](https://github.com/MapColonies/infra-packages/compare/tracing-utils-v2.0.0...tracing-utils-v3.0.0) (2026-11-15)
 
 
