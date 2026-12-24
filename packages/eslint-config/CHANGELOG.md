@@ -1,5 +1,16 @@
 # Changelog
 
+## [11.0.0](https://github.com/MapColonies/infra-packages/compare/eslint-config-v10.0.0...eslint-config-v11.0.0) (2026-12-24)
+
+
+### ⚠ BREAKING CHANGES
+
+* **eslint-config:** change return-await rule to always enforce usage ([#200](https://github.com/MapColonies/infra-packages/issues/200))
+
+### 🎉 Features
+
+* **eslint-config:** change return-await rule to always enforce usage ([#200](https://github.com/MapColonies/infra-packages/issues/200)) ([1eef7fe](https://github.com/MapColonies/infra-packages/commit/1eef7fe76cebd79a83134fa2ddfc9431fb0b39e4))
+
 ## [10.0.0](https://github.com/MapColonies/infra-packages/compare/eslint-config-v9.0.0...eslint-config-v10.0.0) (2026-11-26)
 
 
