@@ -8,7 +8,7 @@
 npm install --save-dev @map-colonies/tsconfig @types/node
 ```
 
-The config requires [TypeScript](https://www.typescriptlang.org/) 5.9 or later.
+The config requires [TypeScript](https://www.typescriptlang.org/) 6.0 or later.
 
 ## Usage
 
@@ -26,6 +26,11 @@ The config requires [TypeScript](https://www.typescriptlang.org/) 5.9 or later.
 - `tsconfig-library.json` - For use in libraries published to npm
 - `tsconfig-build.json` - Build-only preset that sets `rootDir` to `${configDir}/src`. Extend it from `tsconfig.build.json` together with the package `tsconfig.json`: `"extends": ["./tsconfig.json", "@map-colonies/tsconfig/tsconfig-build"]`
 - `tsconfig-base.json` - The base tsconfig file
+
+## Upgrading to 4.0.0
+
+- Requires TypeScript 6.0 or later. Tools that bundle their own compiler need one too: `@microsoft/api-extractor` needs 7.60.0 or later.
+- `lib` has `ES2025.Collection` instead of `ESNext.Collection`. `Map#getOrInsert` and `getOrInsertComputed` are no longer typed, because Node 24 doesn't have them. If you only run on a newer Node that does, add `ESNext.Collection` to your own `lib` (your list replaces ours, so copy it in full).
 
 ## Upgrading to 3.0.0
 
