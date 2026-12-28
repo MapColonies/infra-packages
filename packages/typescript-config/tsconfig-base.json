@@ -16,7 +16,7 @@
     "outDir": "${configDir}/dist",
     "sourceMap": true,
 
-    "lib": ["es2024", "ESNext.Array", "ESNext.Collection", "ESNext.Error", "ESNext.Iterator", "ESNext.Promise"],
+    "lib": ["es2024", "ESNext.Array", "ES2025.Collection", "ESNext.Error", "ESNext.Iterator", "ESNext.Promise"],
 
     "allowSyntheticDefaultImports": true,
     "types": ["node"]
